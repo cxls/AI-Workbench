@@ -1,0 +1,59 @@
+{
+  "name": "ai-workbench",
+  "version": "0.1.0",
+  "description": "AI Workbench is a web management interface for local AI CLI tools, unifying sessions, image input, prompt sending, and execution output in the browser.",
+  "author": "flight",
+  "type": "module",
+  "homepage": "https://github.com/cxls/AI-Workbench",
+  "bugs": {
+    "url": "https://github.com/cxls/AI-Workbench/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cxls/AI-Workbench.git"
+  },
+  "bin": {
+    "ai-workbench": "./bin/ai-workbench.js"
+  },
+  "files": [
+    "bin",
+    "client/dist",
+    "server/dist",
+    "README.md"
+  ],
+  "keywords": [
+    "ai",
+    "ai-workbench",
+    "cli",
+    "claude-code",
+    "gemini-cli",
+    "kimi-code",
+    "image-prompt",
+    "prompt-composer",
+    "local-first",
+    "webui",
+    "fastify",
+    "react"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:client": "pnpm --filter @ai-workbench/client dev",
+    "dev:server": "pnpm --filter @ai-workbench/server dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "prepack": "npm run build",
+    "start": "node ./bin/ai-workbench.js --no-open"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@fastify/multipart": "^9.0.0",
+    "@fastify/static": "^8.0.0",
+    "fastify": "^5.2.0",
+    "nanoid": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

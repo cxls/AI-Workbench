@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime data
+.ai-manager/
+.claude/
+.gemini/
+.spec-workflow/
+server/.spec-workflow/
+
+# Testing
+coverage/
+
+GEMINI.md
+task.md
+feasibility-analysis.md
